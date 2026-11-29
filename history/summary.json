@@ -5,18 +5,19 @@
     "icon": "https://status.alchemyunbound.net/api_icon.png",
     "slug": "alchemy-unbound-api",
     "status": "degraded",
-    "uptime": "27.18%",
+    "uptime": "27.16%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
     "uptimeYear": "0.00%",
     "time": 201,
-    "timeDay": 110,
-    "timeWeek": 140,
-    "timeMonth": 162,
+    "timeDay": 286,
+    "timeWeek": 160,
+    "timeMonth": 166,
     "timeYear": 198,
     "dailyMinutesDown": {
-      "2026-11-28": 375,
+      "2026-11-29": 334,
+      "2026-11-28": 1440,
       "2026-11-27": 1440,
       "2026-11-26": 1440,
       "2026-11-25": 1440,
@@ -379,8 +380,7 @@
       "2025-12-03": 1440,
       "2025-12-02": 1440,
       "2025-12-01": 1440,
-      "2025-11-30": 1440,
-      "2025-11-29": 1440
+      "2025-11-30": 1440
     }
   },
   {
@@ -395,9 +395,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
     "time": 251,
-    "timeDay": 180,
+    "timeDay": 146,
     "timeWeek": 181,
-    "timeMonth": 204,
+    "timeMonth": 202,
     "timeYear": 246,
     "dailyMinutesDown": {
       "2025-12-03": 22,
@@ -420,8 +420,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.93%",
     "time": 456,
-    "timeDay": 627,
-    "timeWeek": 589,
+    "timeDay": 645,
+    "timeWeek": 607,
     "timeMonth": 611,
     "timeYear": 451,
     "dailyMinutesDown": {
