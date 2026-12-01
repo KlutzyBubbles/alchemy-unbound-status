@@ -1,7 +1,7 @@
 url: $API_URL?token=$API_TOKEN
 status: degraded
 code: 503
-responseTime: 315
-lastUpdated: 2026-12-01T02:43:38.332Z
+responseTime: 305
+lastUpdated: 2026-12-01T22:53:56.283Z
 startTime: 2024-03-25T06:37:26.372Z
 generator: Upptime <https://github.com/upptime/upptime>
