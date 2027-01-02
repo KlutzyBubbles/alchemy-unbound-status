@@ -1,7 +1,7 @@
 url: $STEAM_URL?key=$STEAM_TOKEN&appid=2858840
 status: up
 code: 200
-responseTime: 289
-lastUpdated: 2027-01-02T06:51:01.312Z
+responseTime: 80
+lastUpdated: 2027-01-02T15:33:41.190Z
 startTime: 2024-03-25T06:37:26.822Z
 generator: Upptime <https://github.com/upptime/upptime>
